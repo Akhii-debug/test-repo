@@ -1,1 +1,4 @@
 name:firoz
+email:firoz@gmail.com
+number:4567890
+age:34
